@@ -1,6 +1,6 @@
 # code-tools
 
-Skills for scripting Code-family desktop editors over Chrome DevTools Protocol (CDP): VS Code, Grok Build / Cursor, and other Electron workbenches. `view-image` annotates a local PNG when the agent has no native vision. `code-timeline-recovery` reads local file History after a reset or overwrite.
+Skills for scripting Code-family desktop editors over Chrome DevTools Protocol (CDP): VS Code, Grok Build / Cursor, and other Electron workbenches. `view-image` annotates a local PNG when the agent has no native vision. `code-timeline-recovery` reads local file History after a reset or overwrite. `code-connectivity` checks Remote SSH for VS Code, Cursor, and VSCodium.
 
 Generic `code-*` skills take `--port` and `--window`. If only one of 9333 or 9334 is up, they pick that port. Grok Build skills stay product-specific: the CDP patch, composer send, and agent host daemon.
 
@@ -10,6 +10,7 @@ Generic `code-*` skills take `--port` and `--window`. If only one of 9333 or 933
 |---|---|---|
 | [`vscode-cdp`](skills/vscode-cdp/SKILL.md) | Check stock VS Code CDP, usually `127.0.0.1:9333`. No patch. Enable with `--remote-debugging-port` or `argv.json` `"remote-debugging-port": "9333"`. | VS Code restarted after that flag or `argv.json` key |
 | [`code-timeline-recovery`](skills/code-timeline-recovery/SKILL.md) | Find and restore a file from local History after a git reset, delete, or overwrite. | VS Code, Cursor, or VS Code Server History on disk |
+| [`code-connectivity`](skills/code-connectivity/SKILL.md) | Check Remote SSH transport and remote-server logs. | `ssh` and a Code-family remote server directory |
 | [`grok-build-cdp`](skills/grok-build-cdp/SKILL.md) | Version-aware CDP patch so Grok Build listens on `127.0.0.1:9334`, then verify the agent screen. | nothing |
 | [`code-inventory`](skills/code-inventory/SKILL.md) | Version, targets, protocol domains, page schema. | CDP |
 | [`code-screenshot`](skills/code-screenshot/SKILL.md) | PNG of a workbench window, or a clipped selector. | CDP |
@@ -38,6 +39,7 @@ npx skills add top-5/code-tools
 ```bash
 node skills/vscode-cdp/scripts/vscode-cdp.mjs drill --port 9333
 node skills/code-timeline-recovery/scripts/code-timeline-recovery.mjs drill
+node skills/code-connectivity/scripts/code-connectivity.mjs drill
 node skills/code-inventory/scripts/code-inventory.mjs drill --port 9333 --window "Visual Studio Code"
 node skills/code-screenshot/scripts/code-screenshot.mjs drill --out %TEMP%\code-window.png --port 9334
 

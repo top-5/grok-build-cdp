@@ -4,6 +4,7 @@
 node examples/cdp/run.mjs
 node examples/vscode-cdp/run.mjs
 node examples/code-timeline-recovery/run.mjs
+node examples/code-connectivity/run.mjs
 node examples/send/run.mjs
 node examples/agent-host/run.mjs
 node examples/terminal/run.mjs

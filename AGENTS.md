@@ -9,6 +9,7 @@ Generic `code-*` skills work on VS Code and Grok Build. Pass `--port` and `--win
 |---|---|
 | [`vscode-cdp`](skills/vscode-cdp/SKILL.md) | VS Code CDP must be checked or enabled on localhost, usually 9333. Use `--remote-debugging-port` or `argv.json` `"remote-debugging-port": "9333"`. No patch. |
 | [`code-timeline-recovery`](skills/code-timeline-recovery/SKILL.md) | A file was lost to git reset, delete, or overwrite and local History may still have it. |
+| [`code-connectivity`](skills/code-connectivity/SKILL.md) | A Remote SSH window failed to connect or a reconnect needs confirming. |
 | [`grok-build-cdp`](skills/grok-build-cdp/SKILL.md) | Grok Build CDP is refused or down: `latest`, `inspect`, `patch`, restart, `verify`. |
 | [`code-inventory`](skills/code-inventory/SKILL.md) | After an update, or before a new CDP skill: version, targets, domains, page schema. |
 | [`code-screenshot`](skills/code-screenshot/SKILL.md) | A PNG of a workbench window, or a clipped selector, is needed. |

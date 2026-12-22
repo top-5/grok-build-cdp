@@ -8,6 +8,7 @@ Scripts are Node >= 22, no dependencies, and call the skill scripts in `../skill
 | [`cdp/`](cdp/) | Grok Build `status`, `latest`, `inspect` | read-only |
 | [`vscode-cdp/`](vscode-cdp/) | VS Code CDP `drill` on 9333 | read-only |
 | [`code-timeline-recovery/`](code-timeline-recovery/) | History `drill` | read-only |
+| [`code-connectivity/`](code-connectivity/) | connectivity `drill` | read-only |
 | [`send/`](send/) | Grok CDP `targets` | read-only; `send` needs `--session` and `--text` |
 | [`agent-host/`](agent-host/) | daemon `drill`, `sessions`, `create`, `ask`, `reply` | `drill` is read-only; `ask` starts a real turn |
 | [`terminal/`](terminal/) | Grok terminal `state` | read-only |
